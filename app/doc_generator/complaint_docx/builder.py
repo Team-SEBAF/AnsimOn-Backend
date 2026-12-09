@@ -1,7 +1,7 @@
 from io import BytesIO
 from pathlib import Path
 
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 from app.doc_generator.complaint_docx.context import build_complaint_context
 from app.domain.document.schemas.form_data import ComplaintFormData
