@@ -1,7 +1,7 @@
 from io import BytesIO
 from pathlib import Path
 
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 from app.doc_generator.statement_docx.context import build_statement_context
 from app.domain.document.schemas.form_data import StatementFormData
